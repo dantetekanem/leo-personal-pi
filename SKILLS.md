@@ -32,3 +32,4 @@ My managed Pi skills. Entries link to skill folders in this repo; vendored skill
 | 26 | 2advanced-design | [skills/2advanced-design](./skills/2advanced-design) | Design, animate, and critique interfaces in the taste of 2Advanced Studios' V3-V5 sites, rebuilt for modern accessibility, responsive layout, and performance. |
 | 27 | prove-it-runs | [skills/prove-it-runs](./skills/prove-it-runs) | Prove with breadcrumb log lines that server work runs end to end on a local server, mocking only missing services and never pushing the breadcrumbs. |
 | 28 | better-pr-descriptions | [skills/better-pr-descriptions](./skills/better-pr-descriptions) | Write PR descriptions as What, Context and Validation, with a proof for every claim and steps a person can follow. |
+| 37 | presidential-brief | [skills/presidential-brief](./skills/presidential-brief) | Lead user-facing replies with the point and decision. |
